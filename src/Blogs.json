@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "title": "5 Essential Tips for Caring for Your Indoor Plants Like a Pro",
+    "image": "/images/blog-1.jpeg",
+    "categories": ["Plant Care", "Indoor Gardening", "Tips"],
+    "author": "Plant Expert",
+    "date": "February 9, 2024",
+    "pere": "Discover the fundamental secrets to keeping your houseplants thriving year-round. Learn about proper watering techniques, light requirements, and common mistakes to avoid. From understanding soil drainage to recognizing plant stress signals, these expert tips will transform you into a confident plant parent..."
+  },
+  {
+    "id": 2,
+    "title": "9 Low-Light Plants Perfect for Your Home or Office",
+    "image": "/images/blog-2.jpeg",
+    "categories": ["Plant Selection", "Indoor Plants", "Low Light"],
+    "author": "Plant Expert",
+    "date": "February 7, 2025",
+    "pere": "Transform dimly lit spaces with these stunning low-light champions. From the resilient ZZ plant to the elegant peace lily, discover plants that thrive in challenging lighting conditions. Learn which varieties are perfect for windowless offices, north-facing rooms, and other low-light environments in your home..."
+  },
+  {
+    "id": 3,
+    "title": "The Ultimate Guide to Repotting Your Houseplants",
+    "image": "/images/blog-3.jpeg",
+    "categories": ["Plant Care", "Maintenance", "DIY"],
+    "author": "Plant Expert",
+    "date": "February 5, 2025",
+    "pere": "Learn when and how to repot your plants for optimal health and growth. Discover the signs that indicate your plant needs a new home, choose the right pot size and soil mix, and master the step-by-step repotting process. Avoid common repotting mistakes that can shock or damage your beloved plants..."
+  },
+  {
+    "id": 4,
+    "title": "Seasonal Plant Care: Preparing Your Plants for Winter",
+    "image": "/images/blog-4.jpeg",
+    "categories": ["Seasonal Care", "Winter", "Plant Health"],
+    "author": "Plant Expert",
+    "date": "February 3, 2025",
+    "pere": "Help your plants survive and thrive during the colder months with these essential winter care tips. Learn about adjusting watering schedules, managing humidity levels, and protecting plants from dry indoor air. Discover which plants need special attention during winter and how to maintain their health until spring returns..."
+  },
+  {
+    "id": 5,
+    "title": "6 Air-Purifying Plants That Will Transform Your Home",
+    "image": "/images/blog-5.jpeg",
+    "categories": ["Air Purification", "Health Benefits", "Indoor Plants"],
+    "author": "Plant Expert",
+    "date": "February 1, 2025",
+    "pere": "Breathe easier with these scientifically-proven air-purifying plants that remove toxins from your indoor environment. From the powerful snake plant to the beautiful peace lily, discover which plants NASA recommends for cleaner air. Learn placement tips and care requirements for maximum air-purifying benefits in your home..."
+  },
+  {
+    "id": 6,
+    "title": "Plant Propagation: Growing New Plants from Your Favorites",
+    "image": "/images/blog-6.jpeg",
+    "categories": ["Propagation", "DIY", "Plant Growth"],
+    "author": "Plant Expert",
+    "date": "January 29, 2025",
+    "pere": "Multiply your plant collection for free with these proven propagation techniques. Learn how to propagate popular houseplants through cuttings, division, and leaf propagation. Discover the best times to propagate, essential tools needed, and step-by-step instructions for successful plant multiplication. Create gifts for friends or expand your green family..."
+  },
+  {
+    "id": 7,
+    "title": "Common Plant Problems and How to Solve Them",
+    "image": "/images/blog-7.jpeg",
+    "categories": ["Troubleshooting", "Plant Health", "Solutions"],
+    "author": "Plant Expert",
+    "date": "January 27, 2025",
+    "pere": "Diagnose and treat the most common houseplant issues with this comprehensive troubleshooting guide. Learn to identify signs of overwatering, underwatering, pest problems, and nutrient deficiencies. Get practical solutions for yellowing leaves, brown tips, wilting, and other plant health concerns that every plant parent encounters..."
+  },
+  {
+    "id": 8,
+    "title": "Creating the Perfect Indoor Garden: A Beginner's Guide",
+    "image": "/images/blog-8.jpeg",
+    "categories": ["Indoor Gardening", "Beginners", "Garden Design"],
+    "author": "Plant Expert",
+    "date": "January 25, 2025",
+    "pere": "Start your indoor gardening journey with confidence using this comprehensive beginner's guide. Learn how to select the right plants for your space, create attractive plant arrangements, and maintain a thriving indoor garden. Discover space-saving techniques, container options, and design tips to create your own green oasis at home..."
+  },
+  {
+    "id": 9,
+    "title": "Sustainable Gardening: Eco-Friendly Plant Care Practices",
+    "image": "/images/blog-9.jpeg",
+    "categories": ["Sustainability", "Eco-Friendly", "Green Living"],
+    "author": "Plant Expert",
+    "date": "January 23, 2025",
+    "pere": "Embrace sustainable gardening practices that benefit both your plants and the environment. Learn about organic fertilizers, water conservation techniques, composting basics, and eco-friendly pest control methods. Discover how to create a sustainable indoor garden that reduces waste and promotes healthy plant growth naturally..."
+  },
+  {
+    "id": 10,
+    "title": "The Benefits of Plants for Mental Health and Well-being",
+    "image": "/images/blog-10.jpeg",
+    "categories": ["Mental Health", "Wellness", "Benefits"],
+    "author": "Plant Expert",
+    "date": "January 21, 2025",
+    "pere": "Discover the scientifically-proven mental health benefits of having plants in your living and working spaces. Learn how houseplants can reduce stress, improve focus, boost mood, and create a sense of calm. Explore which plants are best for different spaces and how gardening activities can serve as therapeutic practices for overall well-being..."
+  }
+]
